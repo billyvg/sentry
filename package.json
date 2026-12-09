@@ -125,7 +125,7 @@
     "react-router": "3.2.0",
     "react-select": "^3.0.8",
     "react-sparklines": "1.7.0",
-    "react-virtualized": "^9.22.3",
+    "react-virtualized": "^10.0.2",
     "reflux": "0.4.1",
     "regenerator-runtime": "^0.13.3",
     "rrweb-player": "^0.7.13",
